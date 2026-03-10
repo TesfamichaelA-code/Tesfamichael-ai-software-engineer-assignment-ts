@@ -16,9 +16,9 @@ This condition misses the case where oauth2Token exists but is not actually an i
 ```ts
 if (!(this.oauth2Token instanceof OAuth2Token) || this.oauth2Token.expired)
 ```
-Now the refresh runs in two situations: -when the token is not an OAuth2Token instance (covers null and plain objects)
-
-                                        -when the token is an instance but expired
+Now the refresh runs in two situations:
+- when the token is not an OAuth2Token instance (covers null and plain objects)
+- when the token is an instance but expired
 
 ## One edge case the tests don't cover
 
