@@ -3,6 +3,11 @@
 # dependencies
 node_modules/
 
+# lockfiles (pin versions in package.json instead)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
 # build outputs
 dist/
 build/
